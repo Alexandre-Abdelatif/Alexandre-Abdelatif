@@ -54,13 +54,13 @@ Matches two trade files, classifies and ranks the breaks, writes the daily Excel
 
 ## Background
 
-| | |
-|---|---|
-| **BNP Paribas**, RISK Data Analyst Apprentice | Power BI dashboards on projects and budgets, automation in Python and VBA |
-| **SFR**, Data Analyst Apprentice | Customer dashboards, automated reports, SQL migration from Teradata to BigQuery |
-| **University of Malaya**, Research Intern | XGBoost and Random Forest models, automated data pipeline |
-| **EDF**, Data Intern | Neural networks to model flood risk |
-| **CY Tech** | Engineering Degree (MSc equivalent) in Applied Mathematics and Computer Science |
+<table>
+<tr><td><b>BNP Paribas</b>, RISK Data Analyst Apprentice</td><td>Power BI dashboards on projects and budgets, automation in Python and VBA</td></tr>
+<tr><td><b>SFR</b>, Data Analyst Apprentice</td><td>Customer dashboards, automated reports, SQL migration from Teradata to BigQuery</td></tr>
+<tr><td><b>University of Malaya</b>, Research Intern</td><td>XGBoost and Random Forest models, automated data pipeline</td></tr>
+<tr><td><b>EDF</b>, Data Intern</td><td>Neural networks to model flood risk</td></tr>
+<tr><td><b>CY Tech</b></td><td>Engineering Degree (MSc equivalent) in Applied Mathematics and Computer Science</td></tr>
+</table>
 
 ## Tools
 
