@@ -17,7 +17,7 @@ Mostly Python and SQL, plus Power BI when someone has to look at the result.
     └── <a href="https://github.com/Alexandre-Abdelatif/Insurance-Risk-Analysis_ING3BI">Insurance-Risk-Analysis</a>        notebooks, with Khiem Tran-Dinh
 </pre>
 
-Past jobs: risk data at BNP Paribas, SQL and R at SFR, neural nets for flood risk at EDF R&D, and a summer of ML research at the University of Malaya (spotting toxic accounts on X and Reddit).
+Past jobs: risk data at BNP Paribas, mostly SQL and R at SFR (plus a few dashboards), neural nets for flood risk at EDF R&D, and a summer of ML research at the University of Malaya (spotting toxic accounts on X and Reddit).
 
 Off the keyboard: powerlifting, running, road trips. On the keyboard: interactive maps for video games.
 
