@@ -8,6 +8,7 @@ Mostly Python and SQL, plus Power BI when someone has to look at the result.
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/ai-crypto-energy">ai-crypto-energy</a>               will AI use more electricity than Bitcoin?
 │   └── <a href="https://github.com/Alexandre-Abdelatif/energy-data-pipeline">energy-data-pipeline</a>           French power data, dbt + duckdb + airflow
 ├── finance
+│   ├── <a href="https://github.com/Alexandre-Abdelatif/budget-variance-analysis">budget-variance-analysis</a>       city of Paris, voted budget vs what was really spent
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/credit-risk-scoring">credit-risk-scoring</a>            old school scorecard vs xgboost
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/options-market-risk">options-market-risk</a>            FX options, greeks, 4 VaR models backtested
 │   └── <a href="https://github.com/Alexandre-Abdelatif/trade-reconciliation-controls">trade-reconciliation-controls</a>  find the trades that don't match (fake data)
