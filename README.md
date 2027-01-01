@@ -11,9 +11,13 @@ Mostly Python and SQL, plus Power BI when someone has to look at the result.
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/budget-variance-analysis">budget-variance-analysis</a>       city of Paris, voted budget vs what was really spent
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/credit-risk-scoring">credit-risk-scoring</a>            old school scorecard vs xgboost
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/options-market-risk">options-market-risk</a>            FX options, greeks, 4 VaR models backtested
-│   └── <a href="https://github.com/Alexandre-Abdelatif/trade-reconciliation-controls">trade-reconciliation-controls</a>  find the trades that don't match (fake data)
+│   ├── <a href="https://github.com/Alexandre-Abdelatif/trade-reconciliation-controls">trade-reconciliation-controls</a>  find the trades that don't match (fake data)
+│   └── <a href="https://github.com/Alexandre-Abdelatif/transaction-monitoring">transaction-monitoring</a>         which transfers should be checked first (simulated data)
 ├── retail
-│   └── <a href="https://github.com/Alexandre-Abdelatif/retail-sales-bi">retail-sales-bi</a>                1M invoice lines, star schema, streamlit
+│   ├── <a href="https://github.com/Alexandre-Abdelatif/retail-sales-bi">retail-sales-bi</a>                1M invoice lines, star schema, streamlit
+│   └── <a href="https://github.com/Alexandre-Abdelatif/retail-sales-lakehouse">retail-sales-lakehouse</a>         the same invoices in layers, pyspark + delta
+├── documents
+│   └── <a href="https://github.com/Alexandre-Abdelatif/document-qa-assistant">document-qa-assistant</a>          ask EU banking rules a question, get the paragraph
 └── school
     └── <a href="https://github.com/Alexandre-Abdelatif/Insurance-Risk-Analysis_ING3BI">Insurance-Risk-Analysis</a>        notebooks, with Khiem Tran-Dinh
 </pre>
