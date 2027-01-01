@@ -17,6 +17,7 @@ Mostly Python and SQL, plus Power BI when someone has to look at the result.
 │   ├── <a href="https://github.com/Alexandre-Abdelatif/retail-sales-bi">retail-sales-bi</a>                1M invoice lines, star schema, streamlit
 │   └── <a href="https://github.com/Alexandre-Abdelatif/retail-sales-lakehouse">retail-sales-lakehouse</a>         the same invoices in layers, pyspark + delta
 ├── documents
+│   ├── <a href="https://github.com/Alexandre-Abdelatif/complaint-triage-agent">complaint-triage-agent</a>         small LLM with tools vs a simple classifier (the classifier wins)
 │   └── <a href="https://github.com/Alexandre-Abdelatif/document-qa-assistant">document-qa-assistant</a>          ask EU banking rules a question, get the paragraph
 └── school
     └── <a href="https://github.com/Alexandre-Abdelatif/Insurance-Risk-Analysis_ING3BI">Insurance-Risk-Analysis</a>        notebooks, with Khiem Tran-Dinh
